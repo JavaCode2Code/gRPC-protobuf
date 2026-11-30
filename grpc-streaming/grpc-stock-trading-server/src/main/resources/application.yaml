@@ -1,6 +1,0 @@
-spring:
-  grpc:
-   server:
-    port: 50052
-    reflection:
-      enabled: true
