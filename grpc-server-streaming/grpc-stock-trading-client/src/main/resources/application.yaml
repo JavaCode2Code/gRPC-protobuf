@@ -1,0 +1,5 @@
+grpc:
+  client:
+    stockService:
+      address: "static://localhost:50052"
+      negotiationType: PLAINTEXT
