@@ -1,0 +1,1 @@
+grpcurl -d @  -plaintext localhost:9090 stocktrading.StockTradingService/liveTrading < order.txt
